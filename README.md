@@ -12,10 +12,9 @@ Lectures for Optimization methods course @ Yandex School of Data Analysis, Fall 
 | 7. Accelerated first-order methods | Lower bounds and the resisting chain in the smooth convex class. Conjugate gradients on a quadratic, finite termination, and nonlinear CG with a Wolfe line search. Heavy ball: the quadratic rate, the transient, and a smooth strongly convex cycle. Nesterov acceleration, the $1/k^2$ potential, and the ripple a restart removes. | [lecture7.ipynb](lecture7.ipynb) |
 | 8. Newton and quasi-Newton methods | Newton from the quadratic model, the root-finding reading, and the basins of $z^3-1$. Quadratic convergence, and why it is local. Damped Newton, and an indefinite Hessian. Inexact Newton: CG, forcing terms, and Hessian-vector products. The secant equation, BFGS, and Barzilai–Borwein. L-BFGS and the two-loop product. | [lecture8.ipynb](lecture8.ipynb) |
 | 9. Proximal gradient methods | Proximal map, implicit Euler, and Levenberg–Marquardt as a proximal step on the Gauss–Newton model. Trust region, dogleg, and the augmented Jacobian. Closed-form proximal maps. Composite proximal gradient, the $1/k$ gap and the linear rate, FISTA. Sparse logistic regression and nuclear-norm matrix completion. | [lecture9.ipynb](lecture9.ipynb) |
-| 10. Penalty methods and ADMM | | |
-| 11. Interior point methods | | |
-| 12. Stochastic first-order methods | | |
-| 13. Introduction to federated learning | | |
-| 14. TBD | | |
-| 15. Project presentations | | |
+| 10. Penalty methods, ADMM, and interior-point methods | Quadratic penalty and dual ascent: a residual of order $1/\rho$, and a Hessian whose condition number grows with $\rho$. The method of multipliers, variable splitting, and ADMM as two proximal maps, with the $1/k$ residual and a restarted Nesterov acceleration. Total-variation denoising. The logarithmic barrier and the central path. The primal-dual Newton step, Nesterov–Todd scaling, and the gap. The largest disk in a polygon. Where ADMM and an interior-point method each belong. | [lecture10.ipynb](lecture10.ipynb) |
+| 11. Stochastic first-order methods | The finite-sum gradient, and the variance that survives at a minimizer. Constant-step floors for nonconvex, convex, and strongly convex losses; the $1/k$ step; interpolation. Batch size, the ratio $\alpha/b$, and the wall at $2/L$. What heavy ball, Nesterov, tail averaging, and SVRG each keep from lecture 7. Adam, AMSGrad, AdamW, LARS, LAMB. Memory, minibatch BFGS, and a Kronecker factor against a diagonal one. | [lecture11.ipynb](lecture11.ipynb) |
+| 12. Introduction to federated learning | | |
+| 13. TBD | | |
+| 14. Project presentations | | |
 
